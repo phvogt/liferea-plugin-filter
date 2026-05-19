@@ -1,0 +1,14 @@
+[Plugin]
+Module=liferea-plugin-filter
+Loader=python3
+Icon=preferences-desktop-filter
+IAge=2
+Name=Liferea Article List Filter
+Name[de]=Liferea Artikelliste Filter
+Description=Filters articles
+Description[de]=Filtert Artikel
+Authors=Philipp Vogt <philipp@vogt.or.at>
+Copyright=Copyright © 2025 Philipp Vogt
+Website=https://vogt.or.at
+Help=https://vogt.or.at
+
